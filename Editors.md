@@ -4,5 +4,9 @@ Gen uses `{EDITOR:-vi}` to check if a user has set the environmental variable `$
 
 In the case that a user doesn't have either Vi/VIM installed, it is recommended that they set their `$EDITOR` variable in the `.profile` or `.bashrc` or continue to use `-e` to manually select your editor.
 
+Example:
+`EDITOR=/usr/bin/ed`
+`export EDITOR`
+
 
 
