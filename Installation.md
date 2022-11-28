@@ -1,20 +1,27 @@
-## Installing
-run install script:
-_Requires `git`, `sudo` and `curl`_
-```bash
-curl -sSL https://raw.githubusercontent.com/membersincewayback/gen/main/install | bash
-```
- **This will install and symlink script from `$HOME/.gen`**
+# Universal Install
+## Latest Release
+1. Download the latest release.
+   * https://github.com/membersincewayback/gen/releases/latest
+2. Run `make install` inside the script directory to install the script.
+   * **MacOS**: `make PREFIX=/usr/local install`
+   * **Haiku**: `make PREFIX=/boot/home/config/non-packaged install`
+   * **OpenIndiana**: `gmake install`
+   * **MinGW/MSys**: `make -i install`
+   * **NOTE**: You may have to run this as root.
 
-Now you can use `gen [options]` globally.
+## Latest Git Master (Bleeding Edge)
+1. Git clone the repo.
+   * `git clone https://github.com/membersincewayback/gen`
+2. Change working directory to gen.
+   * `cd gen`
+3. Install gen using the Makefile.
+   * `make install`
+   * **MacOS**: `make PREFIX=/usr/local install`
+   * **Haiku**: `make PREFIX=/boot/home/config/non-packaged install`
+   * **OpenIndiana**: `gmake install`
+   * **MinGW/MSys**: `make -i install`
+   * **NOTE**: You may have to run this as root.
 
-Content of install script: [gen/main/install](https://raw.githubusercontent.com/membersincewayback/gen/main/install)
+**NOTE**: Generate can be uninstalled easily using `make uninstall`. This removes all of files from your system.
 
-## Update
-
-Run: `cd $HOME/.gen && git pull`
-
-## Uninstall
-
-Run: `cd $HOME/.gen && ./install uninstall`
-This will delete `$HOME/.gen` and symlink in `/usr/bin/gen`
+**NOTE**: You can run gen from any folder on your system, all the makefile does is move the files to a "sane" location. The Makefile is optional.
