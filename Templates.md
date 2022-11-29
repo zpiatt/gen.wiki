@@ -1,5 +1,5 @@
 ## Custom Template Integration
-Generate now has integrated support for custom templates when installed via `Makefile`. (https://github.com/membersincewayback/gen/wiki/Installation)
+Generate now has integrated support for custom templates when installed via `Makefile` (https://github.com/membersincewayback/gen/wiki/Installation).
 `Makefile` will create a template directory in your home directory (`/home/<username>/.gen/templates`) and `gen` will automatically detect it's existence.
 
 To utilize custom templates you simply need to create a file named "`template`" with an extension recognized by `gen` (example: `template.sh`) and gen will automatically detect and use your custom template.
