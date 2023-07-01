@@ -1,7 +1,7 @@
 # Universal Install
 ## Latest Release
 1. Download the latest release.
-   * https://github.com/membersincewayback/gen/releases/latest
+   * https://github.com/zpiatt/gen/releases/latest
 2. Run `make install` inside the script directory to install the script.
    * **MacOS**: `make PREFIX=/usr/local install`
    * **Haiku**: `make PREFIX=/boot/home/config/non-packaged install`
@@ -11,7 +11,7 @@
 
 ## Latest Git Master (Bleeding Edge)
 1. Git clone the repo.
-   * `git clone https://github.com/membersincewayback/gen`
+   * `git clone https://github.com/zpiatt/gen`
 2. Change working directory to gen.
    * `cd gen`
 3. Install gen using the Makefile.
